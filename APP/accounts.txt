@@ -1,0 +1,7 @@
+current 1000 Bilal 1234 88394
+current 1001 Usman 1234 8000
+current 1002 Hasan 1234 13000
+current 1003 Ashan 1234 10000
+current 1004 Mahnoor 1234 13000
+current 1005 Huma 1234 8000
+current 1006 Hannan 1234 5000

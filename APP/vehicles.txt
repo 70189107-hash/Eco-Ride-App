@@ -1,0 +1,7 @@
+Scooter 1 Xiaomi-Pro 40 AVAILABLE -1
+Scooter 2 Ninebot-Max 60 AVAILABLE 1
+Car 3 Nissan-Leaf 100 AVAILABLE 1
+LuxuryCar 4 Tesla-S 95 MISSING 0
+Scooter 5 City-Go 100 AVAILABLE 3
+Car 6 MG-ZS 70 MISSING 0
+LuxuryCar 7 Tesla-Model-X 49 AVAILABLE -3
